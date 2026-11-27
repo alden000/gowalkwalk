@@ -16,11 +16,6 @@ it, and an A-to-B route does not pretend to be a loop.
 It is a static progressive web app. There is no server, no account and no
 upload: the route file is read on the device with the File API and stays there.
 
-This is a generalisation of [UMS Walk & Hike
-2026](https://github.com/alden000/UMS-Walk-Hike-2026), which did all of this for
-one fixed route with the data baked in by a build script. Everything that app
-does, this one does for whatever route you hand it.
-
 ---
 
 ## Using it
